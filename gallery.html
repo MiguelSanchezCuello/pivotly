@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Tour | Pivotly</title>
+    <meta
+      name="description"
+      content="See exactly what Pivotly looks like when your team uses it. CSS-rendered UI mockups of every major view — no sales call required."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="site-logo" aria-label="Pivotly — Home">
+          <span class="logo-mark" aria-hidden="true">⬡</span>
+          <span class="logo-text">Pivotly</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Features</a></li>
+            <li><a href="gallery.html">Product</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-blue nav-demo"
+                >Book a Demo</a
+              >
+            </li>
+          </ul>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Mobile navigation"
+        hidden
+      >
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Features</a>
+        <a href="gallery.html">Product</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-blue">Book a Demo</a>
+      </nav>
+    </header>
+
+    <!-- ── Page Hero ──────────────────────────────────────── -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow" style="color: #93c5fd">Product tour</span>
+        <h1>See Pivotly in Action</h1>
+        <p>
+          No sales calls required. Here's exactly what Pivotly looks like when
+          your team uses it.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Intro ──────────────────────────────────────────── -->
+    <section
+      style="background: var(--color-white); padding-block: var(--space-2xl)"
+    >
+      <div class="container text-center">
+        <p
+          style="
+            font-size: 1.05rem;
+            color: var(--color-gray);
+            max-width: 640px;
+            margin-inline: auto;
+          "
+        >
+          These are real UI mockups of Pivotly's interface — not marketing
+          screenshots, not stock photos. What you see below is what you get when
+          you log in.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Mockup 1: Kanban Board ─────────────────────────── -->
+    <section class="gallery-section">
+      <div class="container">
+        <div
+          class="mockup-wrap fade-in"
+          role="img"
+          aria-label="Pivotly Kanban Board View"
+        >
+          <div class="mockup-header">
+            <div class="mockup-header-dots">
+              <span
+                class="mockup-header-dot"
+                style="background: #ef4444"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #f59e0b"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #10b981"
+              ></span>
+            </div>
+            <div class="mockup-header-title">
+              ⬡ Pivotly — Q4 Product Roadmap &middot; Board View
+            </div>
+            <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.5)">
+              Board
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-kanban-board">
+              <!-- To Do Column -->
+              <div class="mk-col-todo">
+                <div class="mk-col-header">📋 To Do</div>
+                <div class="mk-card">
+                  <div class="mk-card-title">Homepage redesign</div>
+                  <div class="mk-card-meta">
+                    <div class="mk-priority">
+                      <span class="mk-priority-dot medium"></span
+                      ><span class="mk-priority-text">Medium</span>
+                    </div>
+                    <span class="mk-avatar" style="background: #ec4899"
+                      >SL</span
+                    >
+                  </div>
+                  <div class="mk-due">Due Nov 15</div>
+                </div>
+                <div class="mk-card">
+                  <div class="mk-card-title">API rate limiting</div>
+                  <div class="mk-card-meta">
+                    <div class="mk-priority">
+                      <span class="mk-priority-dot high"></span
+                      ><span class="mk-priority-text">High</span>
+                    </div>
+                    <span class="mk-avatar" style="background: #10b981"
+                      >JO</span
+                    >
+                  </div>
+                  <div class="mk-due">Due Nov 12</div>
+                </div>
+                <div class="mk-card">
+                  <div class="mk-card-title">Docs update for v2.4</div>
+                  <div class="mk-card-meta">
+                    <div class="mk-priority">
+                      <span class="mk-priority-dot low"></span
+                      ><span class="mk-priority-text">Low</span>
+                    </div>
+                    <span class="mk-avatar" style="background: #8b5cf6"
+                      >PK</span
+                    >
+                  </div>
+                  <div class="mk-due">Due Nov 20</div>
+                </div>
+              </div>
+              <!-- In Progress Column -->
+              <div class="mk-col-prog">
+                <div class="mk-col-header">⚡ In Progress</div>
+                <div class="mk-card">
+                  <div class="mk-card-title">Auth bug fix</div>
+                  <div class="mk-card-meta">
+                    <div class="mk-priority">
+                      <span class="mk-priority-dot high"></span
+                      ><span class="mk-priority-text">High</span>
+                    </div>
+                    <span class="mk-avatar" style="background: #10b981"
+                      >JO</span
+                    >
+                  </div>
+                  <div class="mk-due">Due Nov 10</div>
+                </div>
+                <div class="mk-card">
+                  <div class="mk-card-title">User onboarding flow</div>
+                  <div class="mk-card-meta">
+                    <div class="mk-priority">
+                      <span class="mk-priority-dot medium"></span
+                      ><span class="mk-priority-text">Medium</span>
+                    </div>
+                    <span class="mk-avatar" style="background: #8b5cf6"
+                      >PK</span
+                    >
+                  </div>
+                  <div class="mk-due">Due Nov 14</div>
+                </div>
+              </div>
+              <!-- Done Column -->
+              <div class="mk-col-done">
+                <div class="mk-col-header">✅ Done</div>
+                <div class="mk-card">
+                  <div class="mk-card-title">Performance audit</div>
+                  <div class="mk-card-meta">
+                    <div class="mk-priority">
+                      <span class="mk-priority-dot low"></span
+                      ><span class="mk-priority-text">Low</span>
+                    </div>
+                    <span class="mk-avatar" style="background: #f59e0b"
+                      >MR</span
+                    >
+                  </div>
+                  <div class="mk-due">Done Nov 7</div>
+                </div>
+                <div class="mk-card">
+                  <div class="mk-card-title">Mobile push notifications</div>
+                  <div class="mk-card-meta">
+                    <div class="mk-priority">
+                      <span class="mk-priority-dot medium"></span
+                      ><span class="mk-priority-text">Medium</span>
+                    </div>
+                    <span class="mk-avatar" style="background: #ec4899"
+                      >SL</span
+                    >
+                  </div>
+                  <div class="mk-due">Done Nov 5</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-caption fade-in">
+          <h3>Kanban Board View</h3>
+          <p>
+            Drag cards between columns, set priorities, assign teammates, and
+            see your whole sprint at a glance. Filters and search are one click
+            away.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Mockup 2: Timeline View ────────────────────────── -->
+    <section class="gallery-section">
+      <div class="container">
+        <div
+          class="mockup-wrap fade-in"
+          role="img"
+          aria-label="Pivotly Timeline / Gantt View"
+        >
+          <div class="mockup-header">
+            <div class="mockup-header-dots">
+              <span
+                class="mockup-header-dot"
+                style="background: #ef4444"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #f59e0b"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #10b981"
+              ></span>
+            </div>
+            <div class="mockup-header-title">
+              ⬡ Pivotly — Sprint 12 &middot; Timeline View
+            </div>
+            <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.5)">
+              Timeline
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-timeline-body">
+              <div class="mt-week-header">
+                <span>Task</span>
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+              </div>
+              <div class="mt-row">
+                <span class="mt-task-name">Homepage redesign</span>
+                <div class="mt-track">
+                  <div class="mt-bar" style="left: 0%; width: 55%"></div>
+                </div>
+              </div>
+              <div class="mt-row">
+                <span class="mt-task-name">API rate limiting</span>
+                <div class="mt-track">
+                  <div class="mt-bar" style="left: 20%; width: 50%"></div>
+                </div>
+              </div>
+              <div class="mt-row">
+                <span class="mt-task-name">Auth bug fix</span>
+                <div class="mt-track">
+                  <div class="mt-bar" style="left: 0%; width: 30%"></div>
+                </div>
+              </div>
+              <div class="mt-row">
+                <span class="mt-task-name">Mobile push notif.</span>
+                <div class="mt-track">
+                  <div class="mt-bar" style="left: 40%; width: 55%"></div>
+                </div>
+              </div>
+              <div class="mt-row">
+                <span class="mt-task-name">User onboarding flow</span>
+                <div class="mt-track">
+                  <div class="mt-bar" style="left: 60%; width: 40%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-caption fade-in">
+          <h3>Timeline / Gantt View</h3>
+          <p>
+            See your sprint in chronological order, spot scheduling conflicts
+            before they become emergencies, and visualize task dependencies
+            across the week.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Mockup 3: Reporting Dashboard ─────────────────── -->
+    <section class="gallery-section">
+      <div class="container">
+        <div
+          class="mockup-wrap fade-in"
+          role="img"
+          aria-label="Pivotly Reporting Dashboard"
+        >
+          <div class="mockup-header">
+            <div class="mockup-header-dots">
+              <span
+                class="mockup-header-dot"
+                style="background: #ef4444"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #f59e0b"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #10b981"
+              ></span>
+            </div>
+            <div class="mockup-header-title">
+              ⬡ Pivotly — Team Metrics &middot; October 2025
+            </div>
+            <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.5)">
+              Reports
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-dashboard-body">
+              <div class="md-stats-row">
+                <div class="md-stat">
+                  <div class="md-stat-num">47</div>
+                  <div class="md-stat-label">Tasks Completed</div>
+                </div>
+                <div class="md-stat">
+                  <div class="md-stat-num">89%</div>
+                  <div class="md-stat-label">On-Time Rate</div>
+                </div>
+                <div class="md-stat">
+                  <div class="md-stat-num">312h</div>
+                  <div class="md-stat-label">Hours Logged</div>
+                </div>
+              </div>
+              <div class="md-chart">
+                <div class="md-chart-title">Tasks completed by week</div>
+                <div class="md-bars">
+                  <div class="md-bar-wrap">
+                    <div class="md-bar-fill" style="height: 45px"></div>
+                    <span class="md-bar-label">W1</span>
+                  </div>
+                  <div class="md-bar-wrap">
+                    <div class="md-bar-fill" style="height: 62px"></div>
+                    <span class="md-bar-label">W2</span>
+                  </div>
+                  <div class="md-bar-wrap">
+                    <div class="md-bar-fill" style="height: 38px"></div>
+                    <span class="md-bar-label">W3</span>
+                  </div>
+                  <div class="md-bar-wrap">
+                    <div class="md-bar-fill" style="height: 58px"></div>
+                    <span class="md-bar-label">W4</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-caption fade-in">
+          <h3>Reporting Dashboard</h3>
+          <p>
+            See exactly how your team is performing this month — tasks shipped,
+            time logged, on-time rate, and weekly velocity — without building a
+            spreadsheet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Mockup 4: Team Inbox ───────────────────────────── -->
+    <section class="gallery-section">
+      <div class="container">
+        <div
+          class="mockup-wrap fade-in"
+          role="img"
+          aria-label="Pivotly Team Inbox and Activity Feed"
+        >
+          <div class="mockup-header">
+            <div class="mockup-header-dots">
+              <span
+                class="mockup-header-dot"
+                style="background: #ef4444"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #f59e0b"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #10b981"
+              ></span>
+            </div>
+            <div class="mockup-header-title">⬡ Pivotly — Team Inbox</div>
+            <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.5)">
+              Inbox
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-inbox-body">
+              <div class="mi-item">
+                <div class="mi-avatar" style="background: #8b5cf6">PK</div>
+                <div class="mi-content">
+                  <div class="mi-action">
+                    <strong>Priya</strong> completed
+                    <strong>'Homepage redesign'</strong>
+                  </div>
+                  <div class="mi-time">2h ago</div>
+                </div>
+              </div>
+              <div class="mi-item">
+                <div class="mi-avatar" style="background: #10b981">JO</div>
+                <div class="mi-content">
+                  <div class="mi-action">
+                    <strong>James</strong> commented on
+                    <strong>'API rate limiting'</strong> — "Pushed a fix, needs
+                    QA review before merge."
+                  </div>
+                  <div class="mi-time">4h ago</div>
+                </div>
+              </div>
+              <div class="mi-item">
+                <div class="mi-avatar" style="background: #ec4899">SL</div>
+                <div class="mi-content">
+                  <div class="mi-action">
+                    <strong>Sasha</strong> assigned you to
+                    <strong>'Mobile push notifications'</strong>
+                  </div>
+                  <div class="mi-time">Yesterday</div>
+                </div>
+              </div>
+              <div class="mi-item">
+                <div class="mi-avatar" style="background: #8b5cf6">PK</div>
+                <div class="mi-content">
+                  <div class="mi-action">
+                    <strong>Priya</strong> created
+                    <strong>'Q1 Planning'</strong> project
+                  </div>
+                  <div class="mi-time">Yesterday</div>
+                </div>
+              </div>
+              <div class="mi-item">
+                <div class="mi-avatar" style="background: #10b981">JO</div>
+                <div class="mi-content">
+                  <div class="mi-action">
+                    <strong>James</strong> updated the roadmap — added 3 tasks
+                    to Sprint 13
+                  </div>
+                  <div class="mi-time">2 days ago</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-caption fade-in">
+          <h3>Team Inbox &amp; Activity Feed</h3>
+          <p>
+            A chronological view of everything happening across your projects —
+            no context-switching required, no information hidden in someone
+            else's email thread.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Mockup 5: Integration Settings ────────────────── -->
+    <section class="gallery-section">
+      <div class="container">
+        <div
+          class="mockup-wrap fade-in"
+          role="img"
+          aria-label="Pivotly Integration Settings Panel"
+        >
+          <div class="mockup-header">
+            <div class="mockup-header-dots">
+              <span
+                class="mockup-header-dot"
+                style="background: #ef4444"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #f59e0b"
+              ></span>
+              <span
+                class="mockup-header-dot"
+                style="background: #10b981"
+              ></span>
+            </div>
+            <div class="mockup-header-title">⬡ Pivotly — Integrations</div>
+            <div style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.5)">
+              Settings
+            </div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-integrations-body">
+              <div class="mint-row">
+                <div class="mint-left">
+                  <span class="mint-icon">💬</span>
+                  <span class="mint-name">Slack</span>
+                </div>
+                <div class="mint-right">
+                  <span class="mint-status connected">Connected</span>
+                  <button class="mint-btn">Manage</button>
+                </div>
+              </div>
+              <div class="mint-row">
+                <div class="mint-left">
+                  <span class="mint-icon">🐙</span>
+                  <span class="mint-name">GitHub</span>
+                </div>
+                <div class="mint-right">
+                  <span class="mint-status connected">Connected</span>
+                  <button class="mint-btn">Manage</button>
+                </div>
+              </div>
+              <div class="mint-row">
+                <div class="mint-left">
+                  <span class="mint-icon">📁</span>
+                  <span class="mint-name">Google Workspace</span>
+                </div>
+                <div class="mint-right">
+                  <span class="mint-status connected">Connected</span>
+                  <button class="mint-btn">Manage</button>
+                </div>
+              </div>
+              <div class="mint-row">
+                <div class="mint-left">
+                  <span class="mint-icon">⚡</span>
+                  <span class="mint-name">Zapier</span>
+                </div>
+                <div class="mint-right">
+                  <span class="mint-status connected">Connected</span>
+                  <button class="mint-btn">Manage</button>
+                </div>
+              </div>
+              <div class="mint-row">
+                <div class="mint-left">
+                  <span class="mint-icon">🔵</span>
+                  <span class="mint-name">Jira</span>
+                </div>
+                <div class="mint-right">
+                  <span class="mint-status available">Available</span>
+                  <button class="mint-btn primary">Connect</button>
+                </div>
+              </div>
+              <div class="mint-row">
+                <div class="mint-left">
+                  <span class="mint-icon">🟠</span>
+                  <span class="mint-name">HubSpot</span>
+                </div>
+                <div class="mint-right">
+                  <span class="mint-status available">Available</span>
+                  <button class="mint-btn primary">Connect</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-caption fade-in">
+          <h3>Integration Settings Panel</h3>
+          <p>
+            Connect the tools your team already uses in seconds. No developer
+            required. Toggle integrations on or off, manage permissions, and
+            configure sync behavior per project.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Final CTA ──────────────────────────────────────── -->
+    <section class="final-cta">
+      <div class="container">
+        <h2>Like what you see?</h2>
+        <p>Start your free 14-day trial and get your team live today.</p>
+        <div
+          style="
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+          "
+        >
+          <a href="contact.html" class="btn btn-blue btn-lg"
+            >Start Free Trial</a
+          >
+          <a href="contact.html" class="btn btn-outline-white btn-lg"
+            >Book a Guided Demo</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Footer ─────────────────────────────────────────── -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="footer-logo">⬡ Pivotly</a>
+          <p>
+            Project management that finally clicks. Built for teams who have
+            better things to do than wrestle with their tools.
+          </p>
+          <p class="footer-cert">
+            SOC 2 Type II Certified · 99.9% Uptime SLA · GDPR Ready
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="services.html">Task Tracking</a></li>
+            <li><a href="services.html">Team Boards</a></li>
+            <li><a href="services.html">Time Tracking</a></li>
+            <li><a href="services.html">Integrations</a></li>
+            <li><a href="services.html">Client Portal</a></li>
+            <li><a href="services.html">Enterprise SSO</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Product Tour</a></li>
+            <li><a href="contact.html">Book a Demo</a></li>
+            <li><a href="contact.html">Support</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            548 Market St, Suite 2100<br />San Francisco, CA 94104<br /><br />
+            <a href="tel:+14155550294">(415) 555-0294</a><br />
+            <a href="mailto:support@pivotly.io">support@pivotly.io</a
+            ><br /><br />
+            Support: Mon–Fri 6am–6pm PT
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pivotly, Inc. All rights reserved.</p>
+        <div class="footer-links-row">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+          <a href="#">Status</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="chat-bubble" id="chat-bubble" aria-label="Open live chat">
+      <svg
+        viewBox="0 0 24 24"
+        width="24"
+        height="24"
+        fill="white"
+        aria-hidden="true"
+      >
+        <path
+          d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"
+        />
+      </svg>
+    </button>
+    <div class="chat-panel" id="chat-panel" hidden>
+      <div class="chat-header">
+        <span>Chat with us</span>
+        <button id="chat-close" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-body">
+        <p>Hi there! 👋 How can we help you today?</p>
+      </div>
+      <div class="chat-input">
+        <input
+          type="text"
+          placeholder="Type a message..."
+          aria-label="Chat message"
+        />
+        <button class="btn btn-blue btn-sm">Send</button>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

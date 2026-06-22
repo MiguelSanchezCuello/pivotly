@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Demo | Pivotly</title>
+    <meta
+      name="description"
+      content="Book a 30-minute demo with the Pivotly team. No scripts, no pressure — just a real look at the product with your team's use case in mind."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="site-logo" aria-label="Pivotly — Home">
+          <span class="logo-mark" aria-hidden="true">⬡</span>
+          <span class="logo-text">Pivotly</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Features</a></li>
+            <li><a href="gallery.html">Product</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-blue nav-demo"
+                >Book a Demo</a
+              >
+            </li>
+          </ul>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Mobile navigation"
+        hidden
+      >
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Features</a>
+        <a href="gallery.html">Product</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-blue">Book a Demo</a>
+      </nav>
+    </header>
+
+    <!-- ── Page Hero ──────────────────────────────────────── -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow" style="color: #93c5fd"
+          >30 minutes. No scripts.</span
+        >
+        <h1>See Pivotly With Your Team's Eyes</h1>
+        <p>
+          A real conversation with a real human. We'll show you exactly what
+          Pivotly looks like for your use case — and answer any question you
+          throw at us.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── What to Expect Steps ───────────────────────────── -->
+    <section class="contact-steps">
+      <div class="steps-row">
+        <div class="fade-in">
+          <div class="step-num">1</div>
+          <div class="step-title">Book</div>
+          <p class="step-desc">
+            Fill out the form below and choose a time slot that works for your
+            schedule. We'll confirm within the hour.
+          </p>
+        </div>
+        <div class="fade-in">
+          <div class="step-num">2</div>
+          <div class="step-title">Meet</div>
+          <p class="step-desc">
+            A 30-minute call with a real human. No scripted sales decks — we
+            talk about your team, your problems, your workflow.
+          </p>
+        </div>
+        <div class="fade-in">
+          <div class="step-num">3</div>
+          <div class="step-title">Go Live</div>
+          <p class="step-desc">
+            Your team is up and running before the call ends. We stay on the
+            line until you're ready to hand off to your team.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Form + Info ────────────────────────────────────── -->
+    <section class="contact-main">
+      <div class="contact-row">
+        <!-- Form -->
+        <div>
+          <div class="contact-form-wrap">
+            <h2>Book Your Demo</h2>
+
+            <div class="form-success" role="alert">
+              You're in! Check your email for a calendar invite from our team.
+              See you soon. 🎉
+            </div>
+
+            <form id="demo-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name"
+                    >First name <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first-name"
+                    required
+                    placeholder="Priya"
+                    autocomplete="given-name"
+                  />
+                  <div class="form-error" aria-live="polite"></div>
+                </div>
+                <div class="form-group">
+                  <label for="last-name"
+                    >Last name <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="last-name"
+                    required
+                    placeholder="Nair"
+                    autocomplete="family-name"
+                  />
+                  <div class="form-error" aria-live="polite"></div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="work-email"
+                  >Work email <span class="req">*</span></label
+                >
+                <input
+                  type="email"
+                  id="work-email"
+                  name="work-email"
+                  required
+                  placeholder="priya@yourcompany.com"
+                  autocomplete="email"
+                />
+                <div class="form-error" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="company"
+                  >Company name <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  required
+                  placeholder="Acme Corp"
+                  autocomplete="organization"
+                />
+                <div class="form-error" aria-live="polite"></div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="team-size"
+                    >Team size <span class="req">*</span></label
+                  >
+                  <select id="team-size" name="team-size" required>
+                    <option value="" disabled selected>Select range</option>
+                    <option value="1-10">1–10 people</option>
+                    <option value="11-50">11–50 people</option>
+                    <option value="51-200">51–200 people</option>
+                    <option value="200+">200+ people</option>
+                  </select>
+                  <div class="form-error" aria-live="polite"></div>
+                </div>
+                <div class="form-group">
+                  <label for="current-tool">Current tool</label>
+                  <select id="current-tool" name="current-tool">
+                    <option value="" disabled selected>
+                      What are you using now?
+                    </option>
+                    <option value="asana">Asana</option>
+                    <option value="jira">Jira</option>
+                    <option value="trello">Trello</option>
+                    <option value="monday">Monday.com</option>
+                    <option value="sheets">Spreadsheets</option>
+                    <option value="nothing">Nothing yet</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="use-case">Primary use case</label>
+                  <select id="use-case" name="use-case">
+                    <option value="" disabled selected>Select one</option>
+                    <option value="engineering">Engineering</option>
+                    <option value="marketing">Marketing</option>
+                    <option value="design">Design</option>
+                    <option value="agency">Agency / Client Work</option>
+                    <option value="hr-ops">HR / Operations</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="demo-time">Preferred demo time</label>
+                  <select id="demo-time" name="demo-time">
+                    <option value="" disabled selected>
+                      Select a preference
+                    </option>
+                    <option value="morning">Morning PT (9am–12pm)</option>
+                    <option value="afternoon">Afternoon PT (12pm–5pm)</option>
+                    <option value="flexible">Flexible — any time works</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-submit">
+                <button type="submit" class="btn btn-blue btn-lg">
+                  Book My Demo &rarr;
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Info Column -->
+        <div class="contact-info fade-in">
+          <h3>Have questions first?</h3>
+          <p>
+            Not ready to book yet? That's fine. Email us or use the chat bubble
+            in the bottom-right corner.
+          </p>
+          <p>
+            <a href="mailto:support@pivotly.io">support@pivotly.io</a><br />
+            <a href="tel:+14155550294">(415) 555-0294</a>
+          </p>
+
+          <address>
+            <strong
+              style="color: var(--color-indigo); font-family: var(--font-head)"
+              >Pivotly HQ</strong
+            ><br />
+            548 Market St, Suite 2100<br />
+            San Francisco, CA 94104<br /><br />
+            Support hours:<br />
+            Mon–Fri, 6am–6pm PT
+          </address>
+
+          <div class="trust-badges">
+            <span class="trust-badge">🔒 SOC 2 Type II</span>
+            <span class="trust-badge">✅ 99.9% Uptime</span>
+            <span class="trust-badge">🎉 14-Day Free Trial</span>
+          </div>
+
+          <!-- Contact FAQ -->
+          <div style="margin-top: var(--space-2xl)">
+            <h3 style="margin-bottom: var(--space-md)">Quick answers</h3>
+            <div
+              class="faq-list"
+              style="border-radius: var(--radius-md); overflow: hidden"
+            >
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Is the demo really free?
+                  <svg
+                    class="faq-chevron"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    aria-hidden="true"
+                  >
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="faq-answer" role="region">
+                  <div class="faq-answer-inner">
+                    Yes. 30 minutes, no obligation, no credit card, no sales
+                    pressure. If it's not a fit, we'll tell you. If you want to
+                    keep exploring, the 14-day free trial starts whenever you're
+                    ready.
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Can I invite my team to the demo?
+                  <svg
+                    class="faq-chevron"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    aria-hidden="true"
+                  >
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="faq-answer" role="region">
+                  <div class="faq-answer-inner">
+                    Absolutely — up to 5 team members are welcome on the call.
+                    We actually recommend it. Once your booking is confirmed,
+                    you'll receive a calendar invite you can forward to anyone
+                    who should join.
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  What if I just want to try it myself?
+                  <svg
+                    class="faq-chevron"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    aria-hidden="true"
+                  >
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="faq-answer" role="region">
+                  <div class="faq-answer-inner">
+                    No problem at all.
+                    <a href="#">Start your free 14-day trial</a> and explore at
+                    your own pace. No credit card required, no time pressure.
+                    The demo is here when you want a walkthrough — not a
+                    requirement.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Footer ─────────────────────────────────────────── -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="footer-logo">⬡ Pivotly</a>
+          <p>
+            Project management that finally clicks. Built for teams who have
+            better things to do than wrestle with their tools.
+          </p>
+          <p class="footer-cert">
+            SOC 2 Type II Certified · 99.9% Uptime SLA · GDPR Ready
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="services.html">Task Tracking</a></li>
+            <li><a href="services.html">Team Boards</a></li>
+            <li><a href="services.html">Time Tracking</a></li>
+            <li><a href="services.html">Integrations</a></li>
+            <li><a href="services.html">Client Portal</a></li>
+            <li><a href="services.html">Enterprise SSO</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Product Tour</a></li>
+            <li><a href="contact.html">Book a Demo</a></li>
+            <li><a href="contact.html">Support</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            548 Market St, Suite 2100<br />San Francisco, CA 94104<br /><br />
+            <a href="tel:+14155550294">(415) 555-0294</a><br />
+            <a href="mailto:support@pivotly.io">support@pivotly.io</a
+            ><br /><br />
+            Support: Mon–Fri 6am–6pm PT
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pivotly, Inc. All rights reserved.</p>
+        <div class="footer-links-row">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+          <a href="#">Status</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="chat-bubble" id="chat-bubble" aria-label="Open live chat">
+      <svg
+        viewBox="0 0 24 24"
+        width="24"
+        height="24"
+        fill="white"
+        aria-hidden="true"
+      >
+        <path
+          d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"
+        />
+      </svg>
+    </button>
+    <div class="chat-panel" id="chat-panel" hidden>
+      <div class="chat-header">
+        <span>Chat with us</span>
+        <button id="chat-close" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-body">
+        <p>Hi there! 👋 How can we help you today?</p>
+      </div>
+      <div class="chat-input">
+        <input
+          type="text"
+          placeholder="Type a message..."
+          aria-label="Chat message"
+        />
+        <button class="btn btn-blue btn-sm">Send</button>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

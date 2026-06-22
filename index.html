@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pivotly — Project Management That Finally Clicks</title>
+    <meta
+      name="description"
+      content="Pivotly helps teams of 10–200 manage projects, track time, and collaborate without the bloat. 14-day free trial, no credit card. Live in under 10 minutes."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="site-logo" aria-label="Pivotly — Home">
+          <span class="logo-mark" aria-hidden="true">⬡</span>
+          <span class="logo-text">Pivotly</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Features</a></li>
+            <li><a href="gallery.html">Product</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-blue nav-demo"
+                >Book a Demo</a
+              >
+            </li>
+          </ul>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Mobile navigation"
+        hidden
+      >
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Features</a>
+        <a href="gallery.html">Product</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-blue">Book a Demo</a>
+      </nav>
+    </header>
+
+    <!-- ── Hero ─────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="section-eyebrow" style="color: #93c5fd"
+            >Trusted by 5,000+ teams</span
+          >
+          <h1>Project management<br /><em>that finally clicks.</em></h1>
+          <p>
+            Used by 5,000+ teams worldwide. Live in under 10 minutes. No credit
+            card required.
+          </p>
+          <div class="hero-ctas">
+            <a href="contact.html" class="btn btn-blue btn-lg"
+              >Start Free Trial</a
+            >
+            <a href="contact.html" class="btn btn-outline-white btn-lg"
+              >Book a Demo</a
+            >
+          </div>
+        </div>
+
+        <!-- Hero UI Mockup -->
+        <div class="hero-visual">
+          <div
+            class="ui-mockup"
+            role="img"
+            aria-label="Pivotly product preview"
+          >
+            <div class="ui-mockup-header">
+              <div class="ui-mockup-dots">
+                <span class="ui-mockup-dot red"></span>
+                <span class="ui-mockup-dot yellow"></span>
+                <span class="ui-mockup-dot green"></span>
+              </div>
+              <span class="ui-mockup-title"
+                >⬡ Pivotly — Q4 Product Roadmap</span
+              >
+              <span class="ui-view-label">Board View</span>
+            </div>
+
+            <!-- Board View -->
+            <div class="ui-view active" data-view="board">
+              <div class="ui-board">
+                <div class="ui-col-todo">
+                  <div class="ui-column-header">📋 To Do</div>
+                  <div class="ui-card">
+                    <div class="ui-card-title">Update homepage copy</div>
+                    <div class="ui-card-meta">
+                      <span class="priority-dot medium"></span>
+                      <span class="ui-avatar b">SL</span>
+                      <span class="ui-due">Nov 12</span>
+                    </div>
+                  </div>
+                  <div class="ui-card">
+                    <div class="ui-card-title">Q3 roadmap planning</div>
+                    <div class="ui-card-meta">
+                      <span class="priority-dot high"></span>
+                      <span class="ui-avatar a">PK</span>
+                      <span class="ui-due">Nov 15</span>
+                    </div>
+                  </div>
+                  <div class="ui-card">
+                    <div class="ui-card-title">Docs update</div>
+                    <div class="ui-card-meta">
+                      <span class="priority-dot low"></span>
+                      <span class="ui-avatar d">JO</span>
+                      <span class="ui-due">Nov 20</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="ui-col-prog">
+                  <div class="ui-column-header">⚡ In Progress</div>
+                  <div class="ui-card">
+                    <div class="ui-card-title">Fix login bug</div>
+                    <div class="ui-card-meta">
+                      <span class="priority-dot high"></span>
+                      <span class="ui-avatar d">JO</span>
+                      <span class="ui-due">Nov 10</span>
+                    </div>
+                  </div>
+                  <div class="ui-card">
+                    <div class="ui-card-title">API integration</div>
+                    <div class="ui-card-meta">
+                      <span class="priority-dot medium"></span>
+                      <span class="ui-avatar a">PK</span>
+                      <span class="ui-due">Nov 14</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="ui-col-done">
+                  <div class="ui-column-header">✅ Done</div>
+                  <div class="ui-card">
+                    <div class="ui-card-title">Design review</div>
+                    <div class="ui-card-meta">
+                      <span class="priority-dot low"></span>
+                      <span class="ui-avatar b">SL</span>
+                      <span class="ui-due">Nov 8</span>
+                    </div>
+                  </div>
+                  <div class="ui-card">
+                    <div class="ui-card-title">Performance audit</div>
+                    <div class="ui-card-meta">
+                      <span class="priority-dot medium"></span>
+                      <span class="ui-avatar c">MR</span>
+                      <span class="ui-due">Nov 7</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline View -->
+            <div class="ui-view" data-view="timeline">
+              <div class="ui-timeline">
+                <div class="ui-timeline-head">
+                  <span>Task</span>
+                  <span>Mon</span><span>Tue</span><span>Wed</span
+                  ><span>Thu</span><span>Fri</span>
+                </div>
+                <div class="ui-timeline-row">
+                  <span class="ui-timeline-name">Homepage redesign</span>
+                  <div class="ui-timeline-track">
+                    <div class="ui-bar" style="left: 0%; width: 60%"></div>
+                  </div>
+                </div>
+                <div class="ui-timeline-row">
+                  <span class="ui-timeline-name">API rate limiting</span>
+                  <div class="ui-timeline-track">
+                    <div class="ui-bar" style="left: 20%; width: 50%"></div>
+                  </div>
+                </div>
+                <div class="ui-timeline-row">
+                  <span class="ui-timeline-name">Auth bug fix</span>
+                  <div class="ui-timeline-track">
+                    <div class="ui-bar" style="left: 0%; width: 30%"></div>
+                  </div>
+                </div>
+                <div class="ui-timeline-row">
+                  <span class="ui-timeline-name">Mobile push notif.</span>
+                  <div class="ui-timeline-track">
+                    <div class="ui-bar" style="left: 40%; width: 60%"></div>
+                  </div>
+                </div>
+                <div class="ui-timeline-row">
+                  <span class="ui-timeline-name">User onboarding</span>
+                  <div class="ui-timeline-track">
+                    <div class="ui-bar" style="left: 60%; width: 40%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reporting View -->
+            <div class="ui-view" data-view="reporting">
+              <div class="ui-reporting">
+                <div class="ui-stat-row">
+                  <div class="ui-stat-card">
+                    <div class="ui-stat-num">47</div>
+                    <div class="ui-stat-lbl">Tasks done</div>
+                  </div>
+                  <div class="ui-stat-card">
+                    <div class="ui-stat-num">89%</div>
+                    <div class="ui-stat-lbl">On-time rate</div>
+                  </div>
+                  <div class="ui-stat-card">
+                    <div class="ui-stat-num">312h</div>
+                    <div class="ui-stat-lbl">Hours logged</div>
+                  </div>
+                </div>
+                <div class="ui-chart-bars">
+                  <div class="ui-bar-col">
+                    <div class="ui-bar-fill" style="height: 45px"></div>
+                    <span class="ui-bar-col-lbl">W1</span>
+                  </div>
+                  <div class="ui-bar-col">
+                    <div class="ui-bar-fill" style="height: 60px"></div>
+                    <span class="ui-bar-col-lbl">W2</span>
+                  </div>
+                  <div class="ui-bar-col">
+                    <div class="ui-bar-fill" style="height: 38px"></div>
+                    <span class="ui-bar-col-lbl">W3</span>
+                  </div>
+                  <div class="ui-bar-col">
+                    <div class="ui-bar-fill" style="height: 55px"></div>
+                    <span class="ui-bar-col-lbl">W4</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Social Proof Bar ───────────────────────────────── -->
+    <div class="proof-bar">
+      <div class="proof-bar-inner">
+        <div class="proof-item"><strong>5,000+</strong> Teams</div>
+        <div class="proof-divider" aria-hidden="true"></div>
+        <div class="proof-item"><strong>SOC 2</strong> Type II</div>
+        <div class="proof-divider" aria-hidden="true"></div>
+        <div class="proof-item"><strong>99.9%</strong> Uptime</div>
+        <div class="proof-divider" aria-hidden="true"></div>
+        <div class="proof-item"><strong>&lt;10 Min</strong> Setup</div>
+      </div>
+    </div>
+
+    <!-- ── Feature Highlights ────────────────────────────── -->
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Everything in one place</span>
+          <h2 class="section-title">Built for how real teams work</h2>
+          <p class="section-subtitle">
+            No bloat. No steep learning curve. Just tools that help your team
+            ship faster.
+          </p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card fade-in">
+            <span class="feature-icon">📋</span>
+            <h3>Task &amp; Project Tracking</h3>
+            <p>
+              Boards, lists, and Gantt. Work how your team actually thinks.
+              Switch views without losing context.
+            </p>
+          </div>
+          <div class="feature-card fade-in">
+            <span class="feature-icon">💬</span>
+            <h3>Team Collaboration</h3>
+            <p>
+              Comments, mentions, file attachments. Everything in one place so
+              no one has to dig through Slack threads.
+            </p>
+          </div>
+          <div class="feature-card fade-in">
+            <span class="feature-icon">⏱️</span>
+            <h3>Time Tracking &amp; Reporting</h3>
+            <p>
+              Know where hours go. Build better estimates next time. Export to
+              CSV or PDF in seconds.
+            </p>
+          </div>
+          <div class="feature-card fade-in">
+            <span class="feature-icon">🔌</span>
+            <h3>Native Integrations</h3>
+            <p>
+              Slack, GitHub, Google Workspace, Zapier. Plug in what you already
+              use without rebuilding your workflow.
+            </p>
+          </div>
+          <div class="feature-card fade-in">
+            <span class="feature-icon">🌐</span>
+            <h3>Client Portal</h3>
+            <p>
+              Give clients visibility without giving them access to everything.
+              Customizable, clean, and professional.
+            </p>
+          </div>
+          <div class="feature-card fade-in">
+            <span class="feature-icon">🔒</span>
+            <h3>Enterprise Security</h3>
+            <p>
+              SSO, 2FA, audit logs, SOC 2 Type II, GDPR-ready. Security that
+              scales with your team.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Customer Logo Bar ──────────────────────────────── -->
+    <div class="logo-bar">
+      <div class="logo-bar-inner">
+        <p class="logo-bar-label">Trusted by teams at</p>
+        <div class="logo-row">
+          <span class="logo-item">Dropbox</span>
+          <span class="logo-item">HubSpot</span>
+          <span class="logo-item">Figma</span>
+          <span class="logo-item">Stripe</span>
+          <span class="logo-item">Notion</span>
+          <span class="logo-item">Canva</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Pricing ────────────────────────────────────────── -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Simple pricing</span>
+          <h2 class="section-title">No surprises. No hidden fees.</h2>
+          <p class="section-subtitle">
+            Start free for 14 days. No credit card required. Upgrade when you're
+            ready.
+          </p>
+        </div>
+
+        <div class="pricing-toggle-wrap">
+          <span class="toggle-label active" id="label-monthly">Monthly</span>
+          <label class="pricing-toggle" aria-label="Toggle annual billing">
+            <input type="checkbox" id="pricing-toggle" />
+            <span class="toggle-slider"></span>
+          </label>
+          <span class="toggle-label" id="label-annual">Annual</span>
+          <span class="save-badge">Save 20%</span>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Starter -->
+          <div class="pricing-card fade-in">
+            <div class="pricing-tier">Starter</div>
+            <div class="price-display">
+              <span class="price-amount" data-monthly="$9" data-annual="$7"
+                >$9</span
+              >
+              <span class="price-unit"> / user / mo</span>
+            </div>
+            <p class="pricing-description">
+              Perfect for small teams getting organized for the first time.
+            </p>
+            <ul class="pricing-features">
+              <li>Up to 15 users</li>
+              <li>Unlimited projects</li>
+              <li>10GB storage</li>
+              <li>Basic integrations</li>
+              <li>Email support</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline-indigo"
+              >Start Free Trial</a
+            >
+          </div>
+
+          <!-- Growth -->
+          <div class="pricing-card featured fade-in">
+            <div class="most-popular-badge">Most Popular</div>
+            <div class="pricing-tier">Growth</div>
+            <div class="price-display">
+              <span class="price-amount" data-monthly="$19" data-annual="$15"
+                >$19</span
+              >
+              <span class="price-unit"> / user / mo</span>
+            </div>
+            <p class="pricing-description">
+              For growing teams that need all the tools without limits.
+            </p>
+            <ul class="pricing-features">
+              <li>Unlimited users</li>
+              <li>All integrations</li>
+              <li>Time tracking &amp; reporting</li>
+              <li>Client portal access</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="contact.html" class="btn btn-blue">Start Free Trial</a>
+          </div>
+
+          <!-- Enterprise -->
+          <div class="pricing-card fade-in">
+            <div class="pricing-tier">Enterprise</div>
+            <div class="price-display">
+              <span
+                class="price-amount"
+                data-monthly="Custom"
+                data-annual="Custom"
+                >Custom</span
+              >
+            </div>
+            <p class="pricing-description">
+              For larger orgs that need control, compliance, and dedicated
+              support.
+            </p>
+            <ul class="pricing-features">
+              <li>SAML 2.0 SSO</li>
+              <li>Dedicated CSM</li>
+              <li>Custom SLA</li>
+              <li>Custom contracts</li>
+              <li>Advanced security &amp; audit logs</li>
+            </ul>
+            <a href="contact.html" class="btn btn-outline-indigo"
+              >Talk to Sales</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Case Study Carousel ───────────────────────────── -->
+    <section class="carousel-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Customer stories</span>
+          <h2 class="section-title">Teams that made the switch</h2>
+        </div>
+        <div class="carousel-wrap">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="case-card">
+                <p class="case-quote">
+                  "Cut project delays by 67% in their first 30 days."
+                </p>
+                <div class="case-meta">
+                  <span class="case-company">Meridian Agency</span>
+                  <span class="case-detail">42-person team</span>
+                  <span class="case-prev-tool">Previously on Asana</span>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="case-card">
+                <p class="case-quote">
+                  "Onboarded 80 engineers in one afternoon. No training sessions
+                  needed."
+                </p>
+                <div class="case-meta">
+                  <span class="case-company">Northfield Labs</span>
+                  <span class="case-detail">80-person engineering team</span>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-slide">
+              <div class="case-card">
+                <p class="case-quote">
+                  "Replaced 3 tools with Pivotly. Saved $14,000/year in SaaS
+                  spend."
+                </p>
+                <div class="case-meta">
+                  <span class="case-company">Coast Creative</span>
+                  <span class="case-detail">25-person creative agency</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button
+            class="carousel-btn"
+            id="carousel-prev"
+            aria-label="Previous slide"
+          >
+            &#8592;
+          </button>
+          <div
+            class="carousel-dots"
+            role="list"
+            aria-label="Carousel navigation"
+          ></div>
+          <button
+            class="carousel-btn"
+            id="carousel-next"
+            aria-label="Next slide"
+          >
+            &#8594;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Integration Logos ──────────────────────────────── -->
+    <section class="integrations-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">30+ integrations</span>
+          <h2 class="section-title">Plug into your existing stack</h2>
+          <p class="section-subtitle">
+            Pivotly plays nice with the tools your team already loves.
+          </p>
+        </div>
+        <div class="integration-grid">
+          <div class="integration-item fade-in">
+            <span class="integration-icon">💬</span
+            ><span class="integration-name">Slack</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">🐙</span
+            ><span class="integration-name">GitHub</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">📁</span
+            ><span class="integration-name">Google Workspace</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">⚡</span
+            ><span class="integration-name">Zapier</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">📝</span
+            ><span class="integration-name">Notion</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">🎨</span
+            ><span class="integration-name">Figma</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">🔵</span
+            ><span class="integration-name">Jira</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">☁️</span
+            ><span class="integration-name">Salesforce</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">🟠</span
+            ><span class="integration-name">HubSpot</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">📹</span
+            ><span class="integration-name">Zoom</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">📦</span
+            ><span class="integration-name">Dropbox</span>
+          </div>
+          <div class="integration-item fade-in">
+            <span class="integration-icon">🟣</span
+            ><span class="integration-name">Microsoft Teams</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Changelog Teaser ───────────────────────────────── -->
+    <section class="changelog-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">What's new</span>
+          <h2 class="section-title">We ship every week</h2>
+          <p class="section-subtitle">
+            Not vaporware. Real features, real changelog.
+          </p>
+        </div>
+        <div class="changelog-list">
+          <div class="changelog-item fade-in">
+            <div class="changelog-version">v2.4 &mdash; Jun 2026</div>
+            <h4>Timeline Dependencies &amp; Critical Path</h4>
+            <p>
+              Timeline view now supports task dependencies and critical path
+              highlighting so you can spot blockers before they happen.
+            </p>
+          </div>
+          <div class="changelog-item fade-in">
+            <div class="changelog-version">v2.3 &mdash; May 2026</div>
+            <h4>Client Portal Launch</h4>
+            <p>
+              Client portal launched with customizable branding and read-only
+              access controls. Give clients visibility without giving up
+              control.
+            </p>
+          </div>
+          <div class="changelog-item fade-in">
+            <div class="changelog-version">v2.2 &mdash; Apr 2026</div>
+            <h4>Native GitHub Integration</h4>
+            <p>
+              Link commits and PRs directly to Pivotly tasks. Engineering teams
+              finally have the context they need in one place.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Final CTA ──────────────────────────────────────── -->
+    <section class="final-cta">
+      <div class="container">
+        <h2>Ready to simplify how your team works?</h2>
+        <p>14 days free. No credit card. Live in under 10 minutes.</p>
+        <a href="contact.html" class="btn btn-blue btn-lg"
+          >Start Your Free 14-Day Trial</a
+        >
+      </div>
+    </section>
+
+    <!-- ── Footer ─────────────────────────────────────────── -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="footer-logo">⬡ Pivotly</a>
+          <p>
+            Project management that finally clicks. Built for teams who have
+            better things to do than wrestle with their tools.
+          </p>
+          <p class="footer-cert">
+            SOC 2 Type II Certified · 99.9% Uptime SLA · GDPR Ready
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="services.html">Task Tracking</a></li>
+            <li><a href="services.html">Team Boards</a></li>
+            <li><a href="services.html">Time Tracking</a></li>
+            <li><a href="services.html">Integrations</a></li>
+            <li><a href="services.html">Client Portal</a></li>
+            <li><a href="services.html">Enterprise SSO</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Product Tour</a></li>
+            <li><a href="contact.html">Book a Demo</a></li>
+            <li><a href="contact.html">Support</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            548 Market St, Suite 2100<br />San Francisco, CA 94104<br /><br />
+            <a href="tel:+14155550294">(415) 555-0294</a><br />
+            <a href="mailto:support@pivotly.io">support@pivotly.io</a
+            ><br /><br />
+            Support: Mon–Fri 6am–6pm PT
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pivotly, Inc. All rights reserved.</p>
+        <div class="footer-links-row">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+          <a href="#">Status</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Live chat bubble -->
+    <button class="chat-bubble" id="chat-bubble" aria-label="Open live chat">
+      <svg
+        viewBox="0 0 24 24"
+        width="24"
+        height="24"
+        fill="white"
+        aria-hidden="true"
+      >
+        <path
+          d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"
+        />
+      </svg>
+    </button>
+    <div class="chat-panel" id="chat-panel" hidden>
+      <div class="chat-header">
+        <span>Chat with us</span>
+        <button id="chat-close" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chat-body">
+        <p>Hi there! 👋 How can we help you today?</p>
+      </div>
+      <div class="chat-input">
+        <input
+          type="text"
+          placeholder="Type a message..."
+          aria-label="Chat message"
+        />
+        <button class="btn btn-blue btn-sm">Send</button>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
